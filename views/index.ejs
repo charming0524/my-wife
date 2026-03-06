@@ -1,0 +1,62 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Saddy</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+
+<div class="hearts"></div>
+
+<div id="intro" class="intro">
+  <h1>Happy 26th Birthday</h1>
+  <h2>Sadiat Oluwakemisola Adeola</h2>
+  <button onclick="enterApp()">Open Your Surprise</button>
+</div>
+
+<div id="main" class="hidden">
+
+<audio id="music" loop>
+<source src="/music.mp3" type="audio/mpeg">
+</audio>
+
+<div class="card">
+
+<h1>Happy <%= age %>th Birthday, <%= name %> 🎂</h1>
+
+<p id="typewriter"></p>
+
+<div class="slideshow">
+<img src="/images/wife1.jpeg" class="slide active">
+    <img src="/images/wife2.jpeg" class="slide">
+    <img src="/images/wife3.jpeg" class="slide">
+    <img src="/images/wife4.jpeg" class="slide">
+    <img src="/images/wife5.jpeg" class="slide">
+    <img src="/images/wife6.jpeg" class="slide">
+    <img src="/images/wife7.jpeg" class="slide">
+    <img src="/images/wife8.jpeg" class="slide">
+    <img src="/images/wife9.jpeg" class="slide">
+    <img src="/images/wife10.jpeg" class="slide">
+</div>
+
+<button onclick="reveal()">Tap for a message ❤️</button>
+
+<p id="secret" class="hidden">
+You are my heart, my joy, and my forever love.
+Life with you is the greatest gift I could ever have.
+</p>
+
+<p class="signature">
+From your husband, Adeola ❤️
+</p>
+
+</div>
+</div>
+
+<script src="/script.js"></script>
+</body>
+</html>

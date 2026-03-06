@@ -1,0 +1,126 @@
+
+body{
+margin:0;
+font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto;
+background:linear-gradient(135deg,#1a0026,#330033,#000000);
+color:white;
+text-align:center;
+overflow-x:hidden;
+}
+
+/* Falling hearts */
+
+.hearts{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+pointer-events:none;
+}
+
+.heart{
+position:absolute;
+color:#ff4d88;
+animation:fall linear infinite;
+font-size:20px;
+}
+
+@keyframes fall{
+0%{
+transform:translateY(-10vh);
+opacity:1;
+}
+100%{
+transform:translateY(110vh);
+opacity:0;
+}
+}
+
+/* Intro */
+
+.intro{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+padding:20px;
+}
+
+.intro h1{
+font-size:38px;
+}
+
+.intro h2{
+font-weight:300;
+margin-bottom:30px;
+}
+
+button{
+padding:14px 28px;
+border:none;
+border-radius:40px;
+background:#ff2e63;
+color:white;
+font-size:16px;
+cursor:pointer;
+}
+
+/* Main */
+
+#main{
+padding:20px;
+display:flex;
+justify-content:center;
+align-items:center;
+min-height:100vh;
+}
+
+.card{
+background:rgba(255,255,255,0.08);
+backdrop-filter:blur(15px);
+border-radius:20px;
+padding:25px;
+max-width:500px;
+width:100%;
+box-shadow:0 10px 40px rgba(0,0,0,0.6);
+}
+
+.card h1{
+font-size:26px;
+}
+
+/* Slideshow */
+
+.slideshow{
+margin:20px 0;
+}
+
+.slide{
+width:100%;
+display:none;
+border-radius:15px;
+}
+
+.slide.active{
+display:block;
+}
+
+.signature{
+margin-top:25px;
+font-size:16px;
+opacity:0.9;
+}
+
+.hidden{
+display:none;
+}
+
+/* Mobile tweaks */
+
+@media (max-width:600px){
+.intro h1{font-size:32px;}
+.card h1{font-size:22px;}
+button{width:100%;}
+}
